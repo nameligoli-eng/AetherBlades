@@ -1,0 +1,11 @@
+{
+ "appId": "com.aetherblades.game",
+ "appName": "Aether Blades",
+ "webDir": "www",
+ "server": {
+  "androidScheme": "https"
+ },
+ "android": {
+  "backgroundColor": "#0b0418"
+ }
+}
